@@ -23,13 +23,9 @@
     <td width="70%" valign="top">
       <h3>Hey there! I'm Jerlyn</h3>
       <p>I'm an Information Technology student.</p>
-      <p>By day, I'm mastering mastering my programming skills, I'm currently learning <b>Python, C, and JavaScript</b>.</p>
+      <p>By day, I'm mastering my programming skills, I'm currently learning <b>Python, C, and JavaScript</b>.</p>
       <p>When I'm not building web applications, you can find me reading books and baking.</p>
-      
-    </td>
   </tr>
 </table>
 
 <br/>
-
-<!-- TOP PROJECTS -->
