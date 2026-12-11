@@ -1,6 +1,6 @@
 <!-- BANNER -->
 <div align="center">
-  <img src="https://images.unsplash.com/photo-1614332287897-cdc485fa562d?q=80&w=1200&auto=format&fit=crop" alt="Banner Image" width="100%" />
+  <img src="https://i.pinimg.com/1200x/64/99/5d/64995d2b2ab8821c269556a07646e9e2.jpg" alt="Banner Image" width="80%" />
 </div>
 
 <br/>
@@ -17,8 +17,8 @@
   <tr>
     <td width="30%" align="center" valign="middle">
       <!-- Replace with your own image URL -->
-     <img src="https://i.pinimg.com/1200x/64/99/5d/64995d2b2ab8821c269556a07646e9e2.jpg" 
-     alt="Ken Kaneki" width="180" style="border-radius: 10px;" />
+     <img src="https://i.pinimg.com/736x/5e/15/d8/5e15d88b92b6916c11edbaeb9ddb3279.jpg" 
+     alt="Ken Kaneki" width="180" style="border-radius: 15px;" />
     </td>
     <td width="70%" valign="top">
       <h3>Hey there! I'm Jerlyn</h3>
